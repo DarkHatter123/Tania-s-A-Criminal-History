@@ -1,0 +1,13 @@
+-Selector de Post Noches
+-Post Noches
+-Extras
+-Game Overs
+-Jumpscares
+-Custom Night
+-Camaras
+-Cutscenes
+-Endings
+-Posicion de los personajes
+-Lineas de voces
+-Detalles(Estrellas y creditos del menu, creditos del final, presentacion de las noches, botones, hora en la oficina, noche ganada, Mapa, Sonido)
+
